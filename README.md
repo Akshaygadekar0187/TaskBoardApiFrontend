@@ -45,7 +45,7 @@ npm install
 Create a `.env` file in root:
 
 ```env
-VITE_API_BASE_URL=https://localhost:5001/api
+REACT_API_BASE_URL=https://localhost:5001/api
 ```
 
 👉 This connects frontend to backend
